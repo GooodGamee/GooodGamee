@@ -10,5 +10,5 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50" style="filter: grayscale(60%) brightness(150%) contrast(85%) hue-rotate(20deg);"/>
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="50" height="50" style="filter: grayscale(60%) brightness(150%) contrast(85%) sepia(0.7) saturate(3) hue-rotate(10deg);"/>
   </div>
-    <p style="color: #aaaaaa; margin-top: 40px;">© 2025 .gg | Дауби-дауби 🚀</p>
+    <p style="color: #aaaaaa; margin-top: 40px;">Дауби-дауби 🚀</p>
 </div>
